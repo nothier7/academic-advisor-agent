@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+coverage/
+dist/
+build/
+
