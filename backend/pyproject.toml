@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "academic-advisor-agent-backend"
+version = "0.1.0"
+description = "FastAPI backend for the Academic Advisor Agent."
+requires-python = ">=3.9"
+dependencies = [
+  "fastapi>=0.115.0",
+  "pydantic>=2.8.0",
+  "python-multipart>=0.0.9",
+  "uvicorn>=0.30.0",
+  "pypdf>=5.0.0",
+  "supabase>=2.6.0",
+  "llama-index>=0.12.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+

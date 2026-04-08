@@ -14,7 +14,7 @@
 
 ## V1 constraints
 
-- Maximum credits per semester defaults to 15.
+- Maximum credits per semester defaults to 18.
 - A course is only eligible if all prerequisites are satisfied by completed courses.
 - Core requirements are prioritized over electives when both are available.
 - Technical electives are chosen using career-path weighting after academic validity is established.

@@ -1,0 +1,25 @@
+{
+  "documents": [
+    {
+      "source_id": "curriculum-core",
+      "title": "CCNY CS Core Curriculum Notes",
+      "text": "Core courses should be completed before specialization electives because they unlock upper-level systems, theory, and software design work."
+    },
+    {
+      "source_id": "backend-profile",
+      "title": "Backend Career Profile",
+      "text": "Backend-oriented students benefit from databases, web technologies, and operating systems because those courses strengthen data modeling, service design, and production systems thinking."
+    },
+    {
+      "source_id": "ml-profile",
+      "title": "Machine Learning Career Profile",
+      "text": "Students targeting machine learning should prioritize strong foundations in mathematics, algorithms, and introductory artificial intelligence."
+    },
+    {
+      "source_id": "planning-principles",
+      "title": "Planning Principles",
+      "text": "Semester plans should keep credit loads manageable, preserve prerequisite order, and surface assumptions when transcript data is incomplete."
+    }
+  ]
+}
+

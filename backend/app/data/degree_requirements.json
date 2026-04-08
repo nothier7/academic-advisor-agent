@@ -1,0 +1,25 @@
+{
+  "program_id": "ccny-cs",
+  "requirement_groups": [
+    {
+      "id": "core_foundations",
+      "label": "Core Foundations",
+      "type": "required_courses",
+      "required_courses": ["CSCI 21100", "CSCI 21200", "MATH 20100", "MATH 39100"]
+    },
+    {
+      "id": "core_cs",
+      "label": "Core Computer Science",
+      "type": "required_courses",
+      "required_courses": ["CSCI 31300", "CSCI 33100", "CSCI 34000", "CSCI 38100"]
+    },
+    {
+      "id": "technical_electives",
+      "label": "Technical Electives",
+      "type": "elective_credits",
+      "minimum_credits": 6,
+      "options": ["CSCI 34300", "CSCI 35500", "CSCI 36000"]
+    }
+  ]
+}
+

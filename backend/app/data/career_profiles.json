@@ -1,0 +1,44 @@
+{
+  "profiles": {
+    "backend": {
+      "label": "Backend Engineer",
+      "tag_weights": {
+        "backend": 3.0,
+        "databases": 2.5,
+        "systems": 2.0,
+        "web": 2.0,
+        "software_engineering": 1.5,
+        "programming": 1.0
+      }
+    },
+    "data": {
+      "label": "Data Engineer / Analyst",
+      "tag_weights": {
+        "databases": 3.0,
+        "math": 2.5,
+        "backend": 1.5,
+        "programming": 1.0
+      }
+    },
+    "ml": {
+      "label": "Machine Learning Engineer",
+      "tag_weights": {
+        "ml": 3.0,
+        "ai": 2.5,
+        "math": 2.0,
+        "programming": 1.5
+      }
+    },
+    "general_swe": {
+      "label": "General Software Engineer",
+      "tag_weights": {
+        "software_engineering": 2.5,
+        "programming": 2.0,
+        "backend": 1.5,
+        "systems": 1.5,
+        "web": 1.5
+      }
+    }
+  }
+}
+

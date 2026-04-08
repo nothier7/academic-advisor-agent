@@ -1,0 +1,115 @@
+{
+  "courses": [
+    {
+      "course_code": "CSCI 21100",
+      "title": "Introduction to Computer Science",
+      "credits": 4,
+      "category": "core",
+      "prerequisites": [],
+      "offered_terms": ["Fall", "Spring"],
+      "tags": ["programming", "foundations"],
+      "description": "Foundational programming and problem solving."
+    },
+    {
+      "course_code": "CSCI 21200",
+      "title": "Data Structures",
+      "credits": 4,
+      "category": "core",
+      "prerequisites": ["CSCI 21100"],
+      "offered_terms": ["Fall", "Spring"],
+      "tags": ["programming", "algorithms"],
+      "description": "Data structures and algorithmic thinking."
+    },
+    {
+      "course_code": "CSCI 31300",
+      "title": "Computer Organization",
+      "credits": 3,
+      "category": "core",
+      "prerequisites": ["CSCI 21200"],
+      "offered_terms": ["Fall"],
+      "tags": ["systems"],
+      "description": "Hardware, memory, and systems fundamentals."
+    },
+    {
+      "course_code": "CSCI 33100",
+      "title": "Software Design Laboratory",
+      "credits": 3,
+      "category": "core",
+      "prerequisites": ["CSCI 21200"],
+      "offered_terms": ["Spring"],
+      "tags": ["software_engineering", "programming"],
+      "description": "Collaborative software construction and design."
+    },
+    {
+      "course_code": "CSCI 34000",
+      "title": "Theory of Computation",
+      "credits": 3,
+      "category": "core",
+      "prerequisites": ["CSCI 21200", "MATH 20100"],
+      "offered_terms": ["Fall", "Spring"],
+      "tags": ["theory"],
+      "description": "Formal languages, automata, and computability."
+    },
+    {
+      "course_code": "CSCI 34300",
+      "title": "Database Systems",
+      "credits": 3,
+      "category": "technical_elective",
+      "prerequisites": ["CSCI 21200"],
+      "offered_terms": ["Fall", "Spring"],
+      "tags": ["backend", "databases"],
+      "description": "Relational modeling and query processing."
+    },
+    {
+      "course_code": "CSCI 35500",
+      "title": "Internet and Web Technologies",
+      "credits": 3,
+      "category": "technical_elective",
+      "prerequisites": ["CSCI 21200"],
+      "offered_terms": ["Spring"],
+      "tags": ["backend", "web"],
+      "description": "Web systems, networking fundamentals, and APIs."
+    },
+    {
+      "course_code": "CSCI 36000",
+      "title": "Artificial Intelligence",
+      "credits": 3,
+      "category": "technical_elective",
+      "prerequisites": ["CSCI 21200", "MATH 20100"],
+      "offered_terms": ["Fall"],
+      "tags": ["ml", "ai"],
+      "description": "Search, planning, and introductory AI techniques."
+    },
+    {
+      "course_code": "CSCI 38100",
+      "title": "Operating Systems",
+      "credits": 3,
+      "category": "core",
+      "prerequisites": ["CSCI 21200", "CSCI 31300"],
+      "offered_terms": ["Spring"],
+      "tags": ["systems", "backend"],
+      "description": "Processes, concurrency, and memory management."
+    },
+    {
+      "course_code": "MATH 20100",
+      "title": "Calculus I",
+      "credits": 4,
+      "category": "math",
+      "prerequisites": [],
+      "offered_terms": ["Fall", "Spring"],
+      "tags": ["math"],
+      "description": "Differential calculus."
+    },
+    {
+      "course_code": "MATH 39100",
+      "title": "Discrete Mathematics",
+      "credits": 3,
+      "category": "math",
+      "prerequisites": ["MATH 20100"],
+      "offered_terms": ["Fall", "Spring"],
+      "tags": ["math", "theory"],
+      "description": "Logic, proof, graphs, and combinatorics."
+    }
+  ]
+}
+
